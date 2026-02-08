@@ -1,0 +1,4 @@
+.env
+emails.txt
+sent_emails.txt
+email_to_be_sent.txt
